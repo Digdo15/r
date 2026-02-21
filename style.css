@@ -1,0 +1,6 @@
+:root { --main-blue: #0056b3; --dark: #333; }
+body { font-family: 'Poppins', sans-serif; margin: 0; }
+.container { width: 85%; margin: auto; padding: 50px 0; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; position: fixed; width: 100%; background: white; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 20px; }

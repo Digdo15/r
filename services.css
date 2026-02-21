@@ -1,0 +1,4 @@
+.services-section { background: #f9f9f9; text-align: center; }
+.service-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+.card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); background: var(--main-blue); color: white; }
